@@ -12,11 +12,10 @@ func main() {
 
     database.Connect()
 
-
     r := router.SetupRouter()
 
     log.Println("Сервер запущен на http://localhost:8080")
-    if err := http.ListenAndServe(":9090", r); err != nil {
+    if err := http.ListenAndServe(":8080", r); err != nil {
         log.Fatal("Ошибка запуска сервера:", err)
     }
 }
